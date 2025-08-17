@@ -64,9 +64,11 @@ const Begin = ({ accentColor }) => {
             loop
             muted
             playsInline
+            preload="auto"
             className="absolute min-w-full min-h-full object-cover"
           >
-            <source src="./public/vediofile/Hero.mp4" type="video/mp4" />
+            <source src="/vediofile/Hero.mp4" type="video/mp4" />
+
             {/* Fallback for browsers that don't support video */}
             <img
               src="https://images.pexels.com/photos/1181406/pexels-photo-1181406.jpeg"
